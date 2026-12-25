@@ -1,0 +1,13 @@
+Date,Description,Debit,Credit,Reference
+2026-12-01,Salary credit,,92000,DEMO001
+2026-12-02,Rent,22000,,DEMO002
+2026-12-03,Netflix subscription,649,,DEMO003
+2026-12-04,Swiggy,450.50,,DEMO004
+2026-12-05,BigBasket groceries,1850,,DEMO005
+2026-12-06,Uber,230,,DEMO006
+2026-12-07,Home loan EMI,9500,,DEMO007
+2026-12-08,Amazon shopping,2100,,DEMO008
+2026-12-10,Electricity,1640,,DEMO009
+2026-12-11,Pharmacy,750,,DEMO010
+2026-12-13,Refund Amazon,,300,DEMO011
+2026-12-14,Zomato,390,,DEMO012
